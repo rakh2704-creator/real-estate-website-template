@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Text | [Page Title]</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header id="site-header"></header>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow center">[Eyebrow Text]</span>
+    <h1>[Main Heading]</h1>
+    <p>[Short introductory sentence.]</p>
+  </div>
+</section>
+
+<div class="container">
+  <form id="filter-form" class="filter-bar">
+    <div class="field">
+      <label for="filter-type">Property Type</label>
+      <select id="filter-type">
+        <option value="">All Types</option>
+        <option value="house">House</option>
+        <option value="apartment">Apartment</option>
+        <option value="condo">Condo</option>
+        <option value="villa">Villa</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="filter-city">City</label>
+      <select id="filter-city">
+        <option value="">All Cities</option>
+        <option value="springfield">Springfield</option>
+        <option value="riverdale">Riverdale</option>
+        <option value="bayview">Bayview</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="filter-price">Max Price</label>
+      <select id="filter-price">
+        <option value="">Any Price</option>
+        <option value="1000">Under $1,000</option>
+        <option value="250000">Under $250,000</option>
+        <option value="400000">Under $400,000</option>
+        <option value="600000">Under $600,000</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="filter-keyword">Keyword</label>
+      <input type="text" id="filter-keyword" placeholder="Search title or address">
+    </div>
+    <button type="reset" class="btn btn-outline" style="border-color:var(--dark);color:var(--dark);">Reset</button>
+  </form>
+</div>
+
+<section>
+  <div class="container">
+    <p class="results-info" id="results-info"></p>
+    <div class="property-grid" id="property-grid"></div>
+    <div class="no-results" id="no-results">
+      <h3>No properties match your filters</h3>
+      <p>Try adjusting your search criteria or resetting the filters.</p>
+    </div>
+  </div>
+</section>
+
+<footer id="site-footer"></footer>
+
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Text | [Page Title]</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header id="site-header"></header>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow center">[Eyebrow Text]</span>
+    <h1>[Main Heading]</h1>
+    <p>[Short introductory sentence.]</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="contact-strip">
+      <div class="contact-strip-item">
+        <span class="label">[Label]</span>
+        <span class="value">[Address]</span>
+      </div>
+      <div class="contact-strip-item">
+        <span class="label">[Label]</span>
+        <span class="value">[Phone]</span>
+      </div>
+      <div class="contact-strip-item">
+        <span class="label">[Label]</span>
+        <span class="value">[Email]</span>
+      </div>
+      <div class="contact-strip-item">
+        <span class="label">[Label]</span>
+        <span class="value">[Hours]</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt-bg">
+  <div class="container">
+    <div class="contact-form-solo">
+      <div class="section-head" style="text-align:left;margin-bottom:32px;">
+        <span class="eyebrow">[Eyebrow Text]</span>
+        <h2 class="section-title" style="text-align:left;">[Section Heading]</h2>
+      </div>
+
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="success-box" id="form-success"></div>
+
+        <div class="field">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="Jane Doe">
+          <div class="error-msg" id="error-name"></div>
+        </div>
+
+        <div class="field">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="jane@example.com">
+          <div class="error-msg" id="error-email"></div>
+        </div>
+
+        <div class="field">
+          <label for="phone">Phone (optional)</label>
+          <input type="tel" id="phone" placeholder="(555) 555-5555">
+          <div class="error-msg" id="error-phone"></div>
+        </div>
+
+        <div class="field">
+          <label for="subject">Subject</label>
+          <select id="subject">
+            <option value="">Select a subject</option>
+            <option value="buying">Buying a Home</option>
+            <option value="renting">Renting a Property</option>
+            <option value="selling">Selling a Property</option>
+            <option value="general">General Inquiry</option>
+          </select>
+          <div class="error-msg" id="error-subject"></div>
+        </div>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="Tell us what you're looking for..."></textarea>
+          <div class="error-msg" id="error-message"></div>
+        </div>
+
+        <button type="submit" class="btn btn-primary">[Button Text]</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer id="site-footer"></footer>
+
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
