@@ -1,1 +1,1 @@
-# real-estate-website-template
+#hotel/agency-website
